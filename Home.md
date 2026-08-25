@@ -8,7 +8,7 @@ dati e in che modo il progetto è predisposto per essere ampliato.
 
 ## Indice
 
-1. [Funzionalità implementate](Funzionalita)
+1. [Funzionalita implementate](Funzionalita)
 2. [Architettura e responsabilità](Architettura-e-responsabilita)
 3. [Classi e interfacce](Classi-e-interfacce)
 4. [Organizzazione dei dati e persistenza](Organizzazione-dei-dati)
