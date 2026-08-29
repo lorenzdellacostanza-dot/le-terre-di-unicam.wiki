@@ -1,5 +1,5 @@
 
-Documentazione del progetto RPG per il corso di **Metodologie di Programmazione** (Unicam,
+Documentazione del progetto RPG per il corso di **MODELLAZIONE E GESTIONE DELLA CONOSCENZA** (Unicam,
 A.A. 2025/26), matricola **125946**.
 
 Questa Wiki descrive il gioco e, soprattutto, **come è fatto dentro**: quali responsabilità sono
